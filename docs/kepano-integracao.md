@@ -1,6 +1,6 @@
 # IntegraêÂ§êÂ£o com kepano/obsidian-skills (camada de Formato)
 
-O core do CêÂ©rebro ARCKHê êÂ© **organizaêÂ§êÂ£o**. A camada de **formato** garante que o
+O core do CêÂ©rebro ARCKHÉ êÂ© **organizaêÂ§êÂ£o**. A camada de **formato** garante que o
 Claude escreva Obsidian *de verdade* ê¢â¬â `[[wikilinks]]`, `.base`, `.canvas`
 vêÂ¡lidos ê¢â¬â em vez de markdown genêÂ©rico. Sem isso, o cêÂ©rebro 3 vira "pasta de
 resumos"; com isso, vira uma wiki conectada e consultêÂ¡vel.

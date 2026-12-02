@@ -1,4 +1,4 @@
-# CLAUDE.md ê¢â¬â CêÂ©rebro ARCKHê
+# CLAUDE.md ê¢â¬â CêÂ©rebro ARCKHÉ
 
 > Este arquivo êÂ© o **roteador** do cêÂ©rebro. O Claude Code (ou Codex) lêÂª ele
 > **obrigatoriamente** no inêÂ­cio de toda sessêÂ£o. êâ° o mapa que diz onde tudo

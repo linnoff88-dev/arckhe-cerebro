@@ -1,6 +1,6 @@
 ---
 name: setup-cerebro
-description: Configurador interativo do CêÂ©rebro ARCKHê. Pergunta ao usuêÂ¡rio quem ele êÂ© em texto livre, depois personaliza o CLAUDE.md e os arquivos-semente do cêÂ©rebro Self. Use no primeiro uso, ou quando o usuêÂ¡rio disser "setup", "configurar cêÂ©rebro", "personalizar".
+description: Configurador interativo do CêÂ©rebro ARCKHÉ. Pergunta ao usuêÂ¡rio quem ele êÂ© em texto livre, depois personaliza o CLAUDE.md e os arquivos-semente do cêÂ©rebro Self. Use no primeiro uso, ou quando o usuêÂ¡rio disser "setup", "configurar cêÂ©rebro", "personalizar".
 ---
 
 # Setup CêÂ©rebro ê¢â¬â Onboarding (texto livre, em PT-BR)
