@@ -1,58 +1,58 @@
 ---
 name: setup-cerebro
-description: Configurador interativo do CêÂ©rebro ARCKHÉ. Pergunta ao usuêÂ¡rio quem ele êÂ© em texto livre, depois personaliza o CLAUDE.md e os arquivos-semente do cêÂ©rebro Self. Use no primeiro uso, ou quando o usuêÂ¡rio disser "setup", "configurar cêÂ©rebro", "personalizar".
+description: Configurador interativo do Cérebro ARCKHÉ. Pergunta ao usuário quem ele é em texto livre, depois personaliza o CLAUDE.md e os arquivos-semente do cérebro Self. Use no primeiro uso, ou quando o usuário disser "setup", "configurar cérebro", "personalizar".
 ---
 
-# Setup CêÂ©rebro ê¢â¬â Onboarding (texto livre, em PT-BR)
+# Setup Cérebro — Onboarding (texto livre, em PT-BR)
 
-Rode de DENTRO da pasta do vault. Personaliza o cêÂ©rebro a partir de uma conversa.
+Rode de DENTRO da pasta do vault. Personaliza o cérebro a partir de uma conversa.
 
-## Passo 1 ê¢â¬â Uma pergunta, texto livre
+## Passo 1 — Uma pergunta, texto livre
 Mostre exatamente esta mensagem e **espere** a resposta (nunca use menu):
 
 ---
 
-**Me conta sobre vocêÂª em algumas frases pra eu montar seu cêÂ©rebro.**
+**Me conta sobre você em algumas frases pra eu montar seu cérebro.**
 
 Responda na ordem que quiser:
-- O que vocêÂª faz?
-- O que mais escapa / o que vocêÂª queria registrar melhor?
-- SêÂ³ trabalho, ou vida pessoal tambêÂ©m?
+- O que você faz?
+- O que mais escapa / o que você queria registrar melhor?
+- Só trabalho, ou vida pessoal também?
 - Tem arquivos pra importar? (PDFs, docs, notas)
-- Quais sêÂ£o seus valores / o que te guia? (pro cêÂ©rebro Self)
+- Quais são seus valores / o que te guia? (pro cérebro Self)
 
 Sem formalidade. Algumas frases bastam.
 
 ---
 
-## Passo 2 ê¢â¬â Inferir e prever (nêÂ£o pergunte mais)
+## Passo 2 — Inferir e prever (não pergunte mais)
 Da resposta em texto livre, infira: papel, principal dor, escopo (trabalho /
-trabalho+pessoal), se tem arquivos, e 1-2 valores. FaêÂ§a inferêÂªncias espertas.
+trabalho+pessoal), se tem arquivos, e 1-2 valores. Faça inferências espertas.
 
-Mostre um preview da personalizaêÂ§êÂ£o (estrutura dos 3 cêÂ©rebros jêÂ¡ êÂ© fixa ê¢â¬â o que
-muda êÂ© o conteêÂºdo do `me.md`, `values.md` e o "Quem sou eu" do `CLAUDE.md`).
-PeêÂ§a confirmaêÂ§êÂ£o em texto livre: "Pode construir assim? Me diz o que mudar."
+Mostre um preview da personalização (estrutura dos 3 cérebros já é fixa — o que
+muda é o conteúdo do `me.md`, `values.md` e o "Quem sou eu" do `CLAUDE.md`).
+Peça confirmação em texto livre: "Pode construir assim? Me diz o que mudar."
 
-## Passo 3 ê¢â¬â Construir apêÂ³s confirmaêÂ§êÂ£o
+## Passo 3 — Construir após confirmação
 Quando confirmar ("pode", "manda", "isso"):
 
 1. **Preencher `2-self/me.md`** com perfil, como gosta de trabalhar, o que delegaria.
-2. **Preencher `2-self/values.md`** com os princêÂ­pios que ele citou.
-3. **Atualizar `CLAUDE.md`** ê¢â â seêÂ§êÂ£o "Quem sou eu" (2-3 frases, 1êÂª pessoa, especêÂ­fico).
-4. Se mencionou regras de escrita/marca ê¢â â crie `2-self/voz.md` (tom de voz) e,
-   se for o caso, `2-self/design.md` ê¢â¬â o `CLAUDE.md` jêÂ¡ aponta pra eles.
-5. Se tem arquivos pra importar ê¢â â diga pra jogar em `0-inbox/` ou
+2. **Preencher `2-self/values.md`** com os princípios que ele citou.
+3. **Atualizar `CLAUDE.md`** → seção "Quem sou eu" (2-3 frases, 1ª pessoa, específico).
+4. Se mencionou regras de escrita/marca → crie `2-self/voz.md` (tom de voz) e,
+   se for o caso, `2-self/design.md` — o `CLAUDE.md` já aponta pra eles.
+5. Se tem arquivos pra importar → diga pra jogar em `0-inbox/` ou
    `3-conhecimento/sources/` e rodar `/triagem` ou `/nota`.
 
-## Passo 4 ê¢â¬â InjeêÂ§êÂ£o de contexto global (opcional)
-Pergunte em texto livre se ele quer que este cêÂ©rebro carregue em toda sessêÂ£o.
+## Passo 4 — Injeção de contexto global (opcional)
+Pergunte em texto livre se ele quer que este cérebro carregue em toda sessão.
 Se sim, acrescente a `~/.claude/CLAUDE.md`:
 ```
-## Meu cêÂ©rebro pessoal
-No inêÂ­cio de cada sessêÂ£o, leia [caminho absoluto do vault]/CLAUDE.md para o
-contexto de quem eu sou, meu trabalho e minhas convenêÂ§êÂµes.
+## Meu cérebro pessoal
+No início de cada sessão, leia [caminho absoluto do vault]/CLAUDE.md para o
+contexto de quem eu sou, meu trabalho e minhas convenções.
 ```
 
-## Passo 5 ê¢â¬â Fechar
-Liste as skills disponêÂ­veis (`/triagem`, `/daily`, `/tldr`, `/nota`, `/socratica`)
+## Passo 5 — Fechar
+Liste as skills disponíveis (`/triagem`, `/daily`, `/tldr`, `/nota`, `/socratica`)
 e sugira o primeiro passo: "Joga umas coisas em `0-inbox/` e roda `/triagem`."

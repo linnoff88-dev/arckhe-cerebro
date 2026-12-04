@@ -1,4 +1,4 @@
-[![arckhe-cerebro-inema — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cerebro-inema/)
+[![arckhe-cerebro — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cerebro/)
 
 <div align="center">
 
@@ -50,7 +50,7 @@ Cada um tem sua pasta, sua regra e sua skill. Os `[[wikilinks]]` cruzam entre
 os três — separação dá ordem, links dão o cérebro pensando junto.
 
 > A teoria completa (3 cérebros × 4 camadas, comparação com outros projetos)
-> está no repositório de pesquisa [`2cerebrox`](https://github.com/linnoff88-dev/2cerebrox).
+> está no repositório de pesquisa [`2cerebrox`](https://github.com/linnoff88-dev/arckhe-2cerebrox).
 
 ## Como funciona
 
@@ -118,5 +118,5 @@ regra e sua ferramenta, conversando com a mesma LLM.
 ---
 
 <div align="center">
-Um projeto <a href="https://linnoff88-dev.github.io/arckhe-cerebro-inema">ARCKHÉ AI</a> · feito com Claude Code
+Um projeto <a href="https://linnoff88-dev.github.io/arckhe-cerebro">ARCKHÉ AI</a> · feito com Claude Code
 </div>
