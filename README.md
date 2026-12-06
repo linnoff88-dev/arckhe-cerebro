@@ -118,5 +118,5 @@ regra e sua ferramenta, conversando com a mesma LLM.
 ---
 
 <div align="center">
-Um projeto <a href="https://linnoff88-dev.github.io/arckhe-cerebro">Arckhé</a> · feito com Claude Code
+Um projeto <a href="https://linnoff88-dev.github.io/arckhe-cerebro/">Arckhé</a> · feito com Claude Code
 </div>
