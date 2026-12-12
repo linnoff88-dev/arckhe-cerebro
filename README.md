@@ -68,7 +68,7 @@ um melhor amanhã — você troca o motor e o cérebro fica.
 ### Linux / macOS
 
 ```bash
-git clone https://github.com/linnoff88-dev/cerebro-arckhe.git
+git clone https://github.com/linnoff88-dev/arckhe-cerebro-arckhe.git
 cd cerebro-arckhe
 ./setup.sh
 ```
