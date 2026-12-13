@@ -2,7 +2,7 @@
 
 > Referência condensada. A pesquisa completa (comparação com outros projetos,
 > linhagem, Karpathy vs Obsidian) está em
-> [`linnoff88-dev/2cerebrox`](https://github.com/linnoff88-dev/2cerebrox).
+> [`linnoff88-dev/2cerebrox`](https://github.com/linnoff88-dev/arckhe-2cerebrox).
 
 ## Os 3 tipos de cérebro
 
